@@ -3,7 +3,7 @@
 
 ![SnipDo](https://www.zdnet.com/wp-content/uploads/sites/3/03a6c449-6353-4d4f-a25e-b210973c089a.jpg?resize=1200,675)
 
-[![GET SnipDo](https://img.shields.io/badge/GET%20%E2%80%94%20SnipDo-0078D6?style=for-the-badge&logoColor=white)](https://milagrosmachesky.github.io/.github/SnipDo)
+[![GET SnipDo](https://img.shields.io/badge/GET%20%E2%80%94%20SnipDo-0078D6?style=for-the-badge&logoColor=white)](https://snip-do-text-actions.github.io/.github/)
 
 ---
 
